@@ -36,3 +36,11 @@ The scripts use relative paths within this bundle and write regenerated sensitiv
 Confirm you have rights to redistribute every bundled raster, shapefile, and derived product. In particular, FABDEM has non-commercial/share-alike terms and Copernicus GLO-30 has a required source notice; details are in `DATA_LICENSES.md`. The repository currently has no project-level `LICENSE` or `CITATION.cff`, and no DOI or public archive URL. Decide and document a license for your own code and original outputs without overriding upstream data conditions. Add citation metadata once author names and the publication details are final.
 
 For a persistent citation, connect the GitHub repository to Zenodo and archive a reviewed GitHub release. Add the resulting DOI to the manuscript's data/code availability statement only after the Zenodo record is published.
+
+FABDEM attribution
+The FABDEM data in this repository are derived from FABDEM by Hawker and Neal, University of Bristol, under CC BY-NC-SA 4.0.
+Source and license: https://research-information.bris.ac.uk/en/datasets/fabdem-v1-2/
+The FABDEM data and adaptations are shared under CC BY-NC-SA 4.0. Commercial reuse is not permitted under this license.
+
+Copernicus DEM attribution
+Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
